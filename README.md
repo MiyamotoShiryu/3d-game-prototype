@@ -59,4 +59,4 @@ C++とDXライブラリを使用して、一人称視点の
 
 WASDキーによる移動、マウスによる視点操作、
 視点方向に応じた移動処理の実演です。
-
+https://github.com/MiyamotoShiryu/3d-game-prototype/issues/1
